@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bipolar Brain &middot; 雙相情緒障礙症文獻日報 &middot; 2026年11月30日</title>
+<meta name="description" content="2026年11月30日 雙相情緒障礙症文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root { --bg: #f0f4f8; --surface: #ffffff; --line: #d0dbe8; --text: #1a2a3a; --muted: #5a6a7a; --accent: #2563eb; --accent-soft: #dbeafe; --accent-deep: #1d4ed8; --card-bg: color-mix(in srgb, var(--surface) 95%, #f0f4f8); --gradient-start: #1e3a5f; --gradient-end: #2563eb; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: linear-gradient(135deg, #f0f4f8 0%, #e8f0fe 50%, #f0f4f8 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 52px; height: 52px; border-radius: 16px; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); display: flex; align-items: center; justify-content: center; font-size: 24px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(37,99,235,0.3); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(37,99,235,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(30,58,95,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(30,58,95,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(30,58,95,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); color: #fff; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #166534; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(22,101,52,0.1); border-radius: 4px; }
+  .utility-mid { color: #92400e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(146,64,14,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,106,122,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(240,244,248,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff; background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end)); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(37,99,235,0.15); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 110px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #60a5fa); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .clinic-banner { margin-top: 48px; animation: fadeUp 0.5s ease 0.4s both; }
+  .clinic-links { display: flex; flex-direction: column; gap: 12px; }
+  .clinic-link { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(30,58,95,0.04); }
+  .clinic-link:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(30,58,95,0.08); }
+  .clinic-icon { font-size: 28px; flex-shrink: 0; }
+  .clinic-name { font-size: 15px; font-weight: 700; color: var(--text); flex: 1; }
+  .clinic-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .clinic-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 70px; font-size: 11px; } .clinic-links { gap: 8px; } .clinic-link { padding: 14px 18px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🧠</div>
+    <div class="header-text">
+      <h1>Bipolar Brain &middot; 雙相情緒障礙症文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年11月30日</span>
+        <span class="badge badge-count">📊 10 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA Nemotron</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">今日文獻亮點聚焦於雙相情緒障礙的風險因子（大麻使用）、健康不平等（毛利族鋰鹽處方差異）、數位表型學應用（智慧型手機睡眠監測）、跨疾病遺傳架構（憂鬱症與糖尿病），以及氯氮平在難治性雙相情緒障礙的實證支持。</p>
+  </div>
+
+  <div class='section'><div class='section-title'><span class='section-icon'>⭐</span>今日精選 TOP Picks</div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#1</span>
+            <span class="emoji-icon">🌿⚠️</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>大麻使用與後續躁症狀及雙相情緒障礙發病風險：系統性綜述與藥物分析</h3>
+          <p class="journal-source">Journal of affective disorders &middot; Cannabis use and subsequent onset of manic symptoms and bipolar disorder: A systematic review and meta-analysis.</p>
+          <p>涵蓋近 700 萬人的大型藥物分析證實，大麻使用顯著增加後續發展雙相情緒障礙（RR=2.46）與躁/輕躁症狀（RR=2.11）的風險，強化臨床早期篩檢與預防的重要性。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">無雙相情緒障礙病史的一般族群（總 N=6,960,517）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">大麻使用（暴露組）</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">未使用大麻者</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">新發雙相情緒障礙診斷與躁/輕躁症狀</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">雙相憂鬱</span><span class="tag">復發預防</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42838231/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#2</span>
+            <span class="emoji-icon">🇳🇿📊</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>紐西蘭雙相情緒障礙藥物發放趨勢：鋰鹽使用穩定但存在種族差異</h3>
+          <p class="journal-source">Bipolar disorders &middot; Trends in Pharmaceutical Dispensing for Bipolar Disorder in Aotearoa New Zealand.</p>
+          <p>15 年全國數據（N=13,807）顯示鋰鹽處方率穩定約 25%，與國際下降趨勢背道而馳；但毛利族取得鋰鹽機率較非毛利族低 32%，凸顯原住民醫療不平等。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">紐西蘭專科診斷雙相情緒障礙患者（2009-2024）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">情緒穩定劑與抗精神病藥物發放模式</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">毛利族 vs 非毛利族、不同年份趨勢</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">鋰鹽、喹硫平、奧氮平、拉莫三嗎、丙戊酸鈉處方率變化</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">鋰鹽治療</span><span class="tag">情緒穩定劑</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43104733/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#3</span>
+            <span class="emoji-icon">📱😴</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>智慧型手機被動感測與活動記錄儀在青少年雙相情緒障礙睡眠指標的一致性研究</h3>
+          <p class="journal-source">Psychiatry research &middot; Agreement between smartphone-based mobile sensing and actigraphy sleep metrics in young people with bipolar disorder.</p>
+          <p>在 14-25 歲雙相情緒障礙青年族群中，智慧型手機被動感測的睡眠起始、結束、中點與總睡眠時間與活動記錄儀高度一致（RMSE <21 分鐘），支持其作為可擴展的數位表型工具監測晝夜節律。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">雙相 I/II 型青少年與年輕成人（PROMPT-BD 研究）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">智慧型手機被動感測睡眠指標</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">活動記錄儀（金標準）</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">睡眠時相、總睡眠時間、清醒後入睡時間（WASO）一致性</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">睡眠與晝夜節律</span><span class="tag">兒少雙相</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42700485/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#4</span>
+            <span class="emoji-icon">🧬🔗</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>重性憂鬱症與第二型糖尿病的共享遺傳架構：壓力-代謝軸的候選基因鑑定</h3>
+          <p class="journal-source">Journal of affective disorders &middot; Shared genetic architecture of major depressive disorder and type 2 diabetes highlights a candidate axis linking stress and metabolism.</p>
+          <p>大規模全基因組關聯分析（MDD N≈100萬、T2D N≈51萬）揭示兩者顯著遺傳相關（rg=0.148），並鑑定出杏仁核為共享轉錄組相關最強組織，FADS1、SLIT1 為跨疾病關鍵基因，支持壓力-代謝軸假說。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">歐洲裔族群 GWAS 大樣本</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">全基因組多基因評分與轉錄組整合分析</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">MDD 與 T2D 遺傳架構比較</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">遺傳相關性、共享位點/基因、組織特異性表現量特徵</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">基因學</span><span class="tag">生物標記</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43103542/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#5</span>
+            <span class="emoji-icon">💊🛡️</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>氯氮平在精神分裂症以外的臨床應用：傘狀系統性綜述</h3>
+          <p class="journal-source">Psychopharmacology &middot; Clozapine beyond schizophrenia: an umbrella systematic review of the off-label uses of clozapine in managing psychiatric, neurological, and behavioural conditions.</p>
+          <p>納入 20 篇系統性綜述的傘狀綜述證實氯氮平在難治性雙相情緒障礙、邊緣性人格障礙、木僵、自殺風險降低等適應症具療效，建議重新檢視臨床指南定位。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">各類精神/神經疾病患者（非精神分裂症）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">氯氮平治療</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">安慰劑或其他活性對照</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">症狀嚴重度、自殺率、死亡率、暴力行為等</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">抗精神病藥物</span><span class="tag">自殺防治</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43086417/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div></div>
+
+  <div class='section'><div class='section-title'><span class='section-icon'>📚</span>其他值得關注的文獻</div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧠👂</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>雙相情緒障礙患者對高表達情緒環境的皮質血流動力學反應：fNIRS 研究</h3>
+          <p class="journal-source">Asian journal of psychiatry</p>
+          <p>雙相情緒障礙患者處理高表達情緒（EE）語音刺激時，內側前額葉皮質（mPFC）調節能力降低與功能連結效率下降，提示 mPFC 為 EE 易感性的神經標記。</p>
+          <div class="card-footer">
+            <span class="tag">神經影像</span><span class="tag">家庭焦點治療</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42976437/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🥗🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>甲醣限制在腦健康與疾病中的分子機制綜述</h3>
+          <p class="journal-source">Metabolic brain disease</p>
+          <p>適度甲醣限制可誘導腦部代謝重編程，增強神經可塑性、抗氧化與自噬，對雙相情緒障礙等精神疾病具潛在神經保護效果，但劑量與性別差異需謹慎評估。</p>
+          <div class="card-footer">
+            <span class="tag">生物標記</span><span class="tag">情緒穩定劑</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43099265/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🏃‍♂️🧘</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>身體活動改善精神分裂症症狀與認知功能：劑量反應藥物分析</h3>
+          <p class="journal-source">Psychiatry research</p>
+          <p>29 項 RCT 藥物分析（N=1,492）顯示身體活動顯著改善陽性/陰性症狀、一般精神病理與認知功能；瑜伽對陽性症狀效果最大，劑量反應趨勢明顯但未達統計顯著。</p>
+          <div class="card-footer">
+            <span class="tag">物理治療與運動</span><span class="tag">認知功能</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43103119/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📈💊</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>伴高唤醒症狀的重性憂鬱症患者接受布瑞哌唑併用療法的真實世界臨床結果</h3>
+          <p class="journal-source">Neurology and therapy</p>
+          <p>真實世界隊列（N=575）顯示布瑞哌唑併用抗憂鬱劑能顯著改善伴高唤醒症狀（易怒、失眠）MDD 患者的 PHQ-9 評分（12 個月平均改善 -2.7 分），排除潛在雙相情緒障礙者後仍具效益。</p>
+          <div class="card-footer">
+            <span class="tag">抗精神病藥物</span><span class="tag">雙相憂鬱</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42905247/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🌍🧩</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>精神疾病暴露組學的範圍綜述：從單一暴露到全程環境因子整合</h3>
+          <p class="journal-source">Environmental research</p>
+          <p>涵蓋 99 篇研究的範圍綜述指出，童年逆境為焦慮、憂鬱、雙相、精神病等多重診斷的核心暴露因子；暴露組寬關聯研究（EXWAS）與機器學習為主流方法，未來需整合生命程序動態暴露。</p>
+          <div class="card-footer">
+            <span class="tag">基因學</span><span class="tag">復發預防</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42982165/" target="_blank">PubMed →</a>
+          </div>
+        </div></div>
+
+  <div class='topic-section section'><div class='section-title'><span class='section-icon'>📊</span>主題分佈</div>
+            <div class="topic-row">
+              <span class="topic-name">雙相憂鬱</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+              <span class="topic-count">4</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">藥物治療</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:75%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">風險因子</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">數位醫療</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">遺傳學</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">神經影像</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">心理社會因素</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">生活型態</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">健康公平</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+              <span class="topic-count">1</span>
+            </div></div>
+
+  <div class='keywords-section section'><div class='section-title'><span class='section-icon'>🏷️</span>關鍵字</div><div class='keywords'><span class="keyword">大麻使用</span><span class="keyword">鋰鹽治療差異</span><span class="keyword">數位表型學</span><span class="keyword">共享遺傳架構</span><span class="keyword">氯氮平非標示用藥</span><span class="keyword">表達情緒</span><span class="keyword">甲醣代謝</span><span class="keyword">身體活動</span><span class="keyword">布瑞哌唑</span><span class="keyword">暴露組學</span></div></div>
+
+  <div class="clinic-banner">
+    <div class="clinic-links">
+      <a href="https://www.leepsyclinic.com/" class="clinic-link" target="_blank">
+        <span class="clinic-icon">🏥</span>
+        <div>
+          <div class="clinic-name">李政洋身心診所首頁</div>
+          <div class="clinic-desc">專業身心科診療服務</div>
+        </div>
+        <span class="clinic-arrow">→</span>
+      </a>
+      <a href="https://blog.leepsyclinic.com/" class="clinic-link" target="_blank">
+        <span class="clinic-icon">📬</span>
+        <div>
+          <div class="clinic-name">訂閱電子報</div>
+          <div class="clinic-desc">接收最新身心醫學資訊</div>
+        </div>
+        <span class="clinic-arrow">→</span>
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3-ultra-550b-a55b</span>
+    <span><a href="https://github.com/u8901006/bipolar-brain">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
