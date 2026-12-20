@@ -14,7 +14,7 @@ from datetime import datetime, timezone, timedelta
 import httpx
 
 API_BASE = "https://integrate.api.nvidia.com/v1"
-MODEL_NAME = "nvidia/nemotron-3-ultra-550b-a55b"
+MODEL_NAME = "nvidia/nemotron-3.5-lightning-30b-a3b"
 FALLBACK_MODEL = "nvidia/nemotron-3-ultra-550b-a55b"
 
 SYSTEM_PROMPT = (
